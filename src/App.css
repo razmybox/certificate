@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -180,5 +184,139 @@
   &::after {
     right: 0;
     border-right-color: var(--border);
+  }
+}
+
+.login-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.46), rgba(238, 242, 245, 0.18)),
+    #f1f4f6;
+  padding: 24px;
+}
+
+.login-card {
+  width: 306px;
+  height: 342px;
+  padding: 20px 22px 21px;
+  background: #ffffff;
+  border: 1px solid #edf0f2;
+  border-radius: 15px;
+  box-shadow:
+    0 12px 26px rgba(37, 48, 61, 0.09),
+    0 2px 6px rgba(37, 48, 61, 0.05);
+  text-align: center;
+}
+
+.company-logo {
+  display: block;
+  width: 202px;
+  height: 54px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.login-card h1 {
+  margin: 12px 0 3px;
+  color: #202225;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 22px;
+  letter-spacing: -0.35px;
+}
+
+.login-caption {
+  margin: 0 0 20px;
+  color: #969696;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.login-form {
+  width: 100%;
+  text-align: left;
+}
+
+.form-field {
+  margin-bottom: 13px;
+}
+
+.form-field:last-of-type {
+  margin-bottom: 9px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 6px;
+  color: #3f464c;
+  font-size: 11.5px;
+  font-weight: 650;
+  line-height: 14px;
+}
+
+.form-field input {
+  width: 100%;
+  height: 38px;
+  padding: 8px 12px;
+  color: #20242a;
+  background: #ffffff;
+  border: 1px solid #e1e3e5;
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.form-field input:focus {
+  border-color: #91a3b9;
+  box-shadow: 0 0 0 3px rgba(117, 144, 174, 0.12);
+}
+
+.sign-in-button {
+  width: 100%;
+  height: 34px;
+  margin-top: 1px;
+  border: 0;
+  border-radius: 18px;
+  background: #7290af;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 34px;
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    transform 100ms ease;
+}
+
+.sign-in-button:disabled {
+  background: #9fb3c9;
+  color: #ffffff;
+  cursor: default;
+  opacity: 1;
+}
+
+.sign-in-button:not(:disabled):hover {
+  background: #607f9f;
+}
+
+.sign-in-button:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 420px) {
+  .login-page {
+    padding: 16px;
+  }
+
+  .login-card {
+    width: min(306px, calc(100vw - 32px));
   }
 }
